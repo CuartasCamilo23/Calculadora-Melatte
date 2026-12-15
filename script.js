@@ -12,3 +12,4 @@ const botonSiete = document.querySelector("#boton-siete");
 const botonOcho = document.querySelector("#boton-ocho");
 const botonNueve = document.querySelector("#boton-nueve");
 const botonCero = document.querySelector("#boton-cero");
+
